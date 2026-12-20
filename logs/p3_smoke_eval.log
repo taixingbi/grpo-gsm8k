@@ -1,0 +1,19 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:  58%|█████▊    | 195/338 [00:00<00:00, 1899.13it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 2018.73it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 3328.81it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 3250.45it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 4126.12it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+16/16 acc=0.562
+{
+  "adapter": "../results/smoke/final_adapter",
+  "n": 16,
+  "accuracy": 0.5625,
+  "format_rate": 0.0625,
+  "truncation_rate": 0.0625,
+  "mean_completion_tokens": 320.8125,
+  "wall_s": 8.2,
+  "peak_gpu_mem_gb": 3.214,
+  "decoding": "greedy",
+  "max_new_tokens": 512
+}

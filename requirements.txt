@@ -1,0 +1,13 @@
+# Python 3.11. Install torch first from the CUDA 12.8 index:
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+# then: pip install -r requirements.txt
+torch==2.11.0
+transformers==5.27.1
+trl==1.20.0
+peft==0.22.0
+datasets==5.2.0
+accelerate==1.16.0
+safetensors==0.8.0
+kernels==0.19.3
+pyarrow==26.0.1
+pytest==9.2.0

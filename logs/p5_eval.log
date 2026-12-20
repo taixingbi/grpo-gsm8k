@@ -1,0 +1,28 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:  54%|█████▍    | 184/338 [00:00<00:00, 1829.10it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 1981.40it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 3156.32it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 3604.90it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 3866.23it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+32/300 acc=0.719
+64/300 acc=0.656
+96/300 acc=0.688
+128/300 acc=0.680
+160/300 acc=0.688
+192/300 acc=0.693
+224/300 acc=0.714
+256/300 acc=0.727
+288/300 acc=0.743
+300/300 acc=0.737
+{
+  "adapter": "../results/grpo_20step/final_adapter",
+  "n": 300,
+  "accuracy": 0.7366666666666667,
+  "format_rate": 0.8533333333333334,
+  "truncation_rate": 0.006666666666666667,
+  "mean_completion_tokens": 257.7266666666667,
+  "wall_s": 68.0,
+  "peak_gpu_mem_gb": 3.557,
+  "decoding": "greedy",
+  "max_new_tokens": 512
+}

@@ -1,0 +1,28 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:  51%|█████     | 172/338 [00:00<00:00, 1694.63it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 1910.73it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 12.03it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 12.03it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 16.44it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 16.43it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files:  62%|██████▏   | 13/21 [00:00<00:00, 128.16it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 138.31it/s]
+32/300 acc=0.594
+64/300 acc=0.641
+96/300 acc=0.646
+128/300 acc=0.672
+160/300 acc=0.675
+192/300 acc=0.667
+224/300 acc=0.692
+256/300 acc=0.680
+288/300 acc=0.691
+300/300 acc=0.687
+{
+  "adapter": null,
+  "n": 300,
+  "accuracy": 0.6866666666666666,
+  "format_rate": 0.07333333333333333,
+  "truncation_rate": 0.03,
+  "mean_completion_tokens": 281.06,
+  "wall_s": 74.0,
+  "peak_gpu_mem_gb": 3.563,
+  "decoding": "greedy",
+  "max_new_tokens": 512
+}

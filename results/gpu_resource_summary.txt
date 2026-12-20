@@ -1,0 +1,5 @@
+phase | samples | mem_used max MiB | util mean % | power mean/max W | temp max C
+P2 baseline eval | 16 | 4877 | 51 | 239/282 | 58
+P3 smoke train+eval | 24 | 9311 | 63 | 254/328 | 65
+P4 20-step GRPO train | 232 | 10371 | 80 | 324/344 | 77
+P5 post-train eval | 58 | 4673 | 55 | 263/305 | 74

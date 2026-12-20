@@ -1,0 +1,40 @@
+{
+  "adapter": "results/grpo_20step/final_adapter",
+  "device": "cpu",
+  "sha256": "08424df4756ece2659425ecade048b8fcee0933378002aa26a82ac35aa383abd",
+  "config_ok": true,
+  "n_tensors": 392,
+  "n_lora_B": 196,
+  "n_lora_B_nonzero": 196,
+  "n_params": 18464768,
+  "n_lora_modules_in_model": 392,
+  "logit_max_abs_diff_vs_base": 7.625,
+  "generation_s": 27.3,
+  "reference_check": [
+    {
+      "gold": "18",
+      "ref_pred": "18",
+      "reload_pred": "18",
+      "answer_match": true,
+      "format_ok": true,
+      "identical_text": false
+    },
+    {
+      "gold": "3",
+      "ref_pred": "3",
+      "reload_pred": "3",
+      "answer_match": true,
+      "format_ok": true,
+      "identical_text": false
+    },
+    {
+      "gold": "70000",
+      "ref_pred": "70000",
+      "reload_pred": "70000",
+      "answer_match": true,
+      "format_ok": false,
+      "identical_text": false
+    }
+  ],
+  "PASS": true
+}

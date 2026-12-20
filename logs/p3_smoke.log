@@ -1,0 +1,540 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Map:   0%|          | 0/7473 [00:00<?, ? examples/s]Map:  67%|██████▋   | 5000/7473 [00:00<00:00, 49357.53 examples/s]Map: 100%|██████████| 7473/7473 [00:00<00:00, 48637.48 examples/s]
+/home/tb/miniconda3/envs/grpo/lib/python3.11/site-packages/transformers/training_args.py:1541: FutureWarning: `gradient_checkpointing` is deprecated and will be removed in v6. Use `activation_checkpointing` instead.
+  warnings.warn(f"`{old}` is deprecated and will be removed in v6. Use `{new}` instead.", FutureWarning)
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<00:52,  6.46it/s]Loading weights:  19%|█▉        | 64/338 [00:00<00:00, 298.62it/s]Loading weights:  36%|███▋      | 123/338 [00:00<00:00, 415.09it/s]Loading weights:  51%|█████     | 173/338 [00:00<00:00, 444.56it/s]Loading weights:  68%|██████▊   | 231/338 [00:00<00:00, 482.30it/s]Loading weights:  86%|████████▌ | 291/338 [00:00<00:00, 511.46it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 453.72it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 3001.75it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 3066.85it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 4034.28it/s]
+trainable params: 18,464,768 || all params: 1,562,179,072 || trainable%: 1.1820
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:20<00:20, 20.85s/it]                                              50%|█████     | 1/2 [00:20<00:20, 20.85s/it]{'loss': '-0.05204', 'grad_norm': '0.09205', 'learning_rate': '0', 'num_tokens': '1.098e+04', 'completions/mean_length': '233.6', 'completions/min_length': '91', 'completions/max_length': '512', 'completions/clipped_ratio': '0.03125', 'completions/mean_terminated_length': '224.6', 'completions/min_terminated_length': '91', 'completions/max_terminated_length': '425', 'rewards/correctness_reward/mean': '0.7188', 'rewards/correctness_reward/std': '0.4568', 'rewards/format_reward/mean': '0.0125', 'rewards/format_reward/std': '0.04919', 'reward': '0.7312', 'reward_std': '0.4673', 'frac_reward_zero_std': '0.5', 'kl': '0.000151', 'entropy': '0.4599', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '20.44', 'epoch': '0.001071', 'gpu_mem_alloc_gb': '5.976', 'gpu_mem_peak_gb': '8.042', 'gpu_mem_reserved_gb': '8.529', 'step_wall_s': '22.9'}
+╭─────────────────────────────────── Step 1 ───────────────────────────────────╮
+│ ┏━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━┓ │
+│ ┃ Prompt        ┃ Completion    ┃ correctness_… ┃ format_rewa… ┃ Advantage ┃ │
+│ ┡━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━┩ │
+│ │ SYSTEM        │ ASSISTANT     │          1.00 │         0.00 │      0.50 │ │
+│ │ You are a     │ To find the   │               │              │           │ │
+│ │ careful math  │ combined      │               │              │           │ │
+│ │ tutor. Solve  │ weight of     │               │              │           │ │
+│ │ the problem   │ John's        │               │              │           │ │
+│ │ step by step. │ elephant and  │               │              │           │ │
+│ │ At the end,   │ donkey, we'll │               │              │           │ │
+│ │ write the     │ follow these  │               │              │           │ │
+│ │ final numeric │ steps:        │               │              │           │ │
+│ │ answer on its │               │               │              │           │ │
+│ │ own line in   │ 1. **Convert  │               │              │           │ │
+│ │ the form      │ the           │               │              │           │ │
+│ │ '####         │ elephant's    │               │              │           │ │
+│ │ <number>'     │ weight from   │               │              │           │ │
+│ │ with no       │ tons to       │               │              │           │ │
+│ │ units.        │ pounds:**     │               │              │           │ │
+│ │               │    \[         │               │              │           │ │
+│ │ USER          │    1 \text{   │               │              │           │ │
+│ │ John has a    │ ton} = 2000   │               │              │           │ │
+│ │ donkey and an │ \text{        │               │              │           │ │
+│ │ elephant.     │ pounds}       │               │              │           │ │
+│ │ The elephant  │    \]         │               │              │           │ │
+│ │ weighs 3 tons │    \[         │               │              │           │ │
+│ │ (a ton is     │    \text{Wei… │               │              │           │ │
+│ │ 2000 pounds). │ of the        │               │              │           │ │
+│ │ The donkey    │ elephant} = 3 │               │              │           │ │
+│ │ weighs 90%    │ \text{ tons}  │               │              │           │ │
+│ │ less.  What   │ \times 2000   │               │              │           │ │
+│ │ is their      │ \text{        │               │              │           │ │
+│ │ combined      │ pounds/ton} = │               │              │           │ │
+│ │ weight in     │ 6000 \text{   │               │              │           │ │
+│ │ pounds?       │ pounds}       │               │              │           │ │
+│ │               │    \]         │               │              │           │ │
+│ │               │               │               │              │           │ │
+│ │               │ 2.            │               │              │           │ │
+│ │               │ **Determine   │               │              │           │ │
+│ │               │ the donkey's  │               │              │           │ │
+│ │               │ weight:**     │               │              │           │ │
+│ │               │    The donkey │               │              │           │ │
+│ │               │ weighs 90%    │               │              │           │ │
+│ │               │ less than the │               │              │           │ │
+│ │               │ elephant.     │               │              │           │ │
+│ │               │ This means    │               │              │           │ │
+│ │               │ the donkey    │               │              │           │ │
+│ │               │ weighs 10% of │               │              │           │ │
+│ │               │ the           │               │              │           │ │
+│ │               │ elephant's    │               │              │           │ │
+│ │               │ weight.       │               │              │           │ │
+│ │               │    \[         │               │              │           │ │
+│ │               │    \text{Wei… │               │              │           │ │
+│ │               │ of the        │               │              │           │ │
+│ │               │ donkey} =     │               │              │           │ │
+│ │               │ 0.10 \times   │               │              │           │ │
+│ │               │ 6000 \text{   │               │              │           │ │
+│ │               │ pounds} = 600 │               │              │           │ │
+│ │               │ \text{        │               │              │           │ │
+│ │               │ pounds}       │               │              │           │ │
+│ │               │    \]         │               │              │           │ │
+│ │               │               │               │              │           │ │
+│ │               │ 3.            │               │              │           │ │
+│ │               │ **Calculate   │               │              │           │ │
+│ │               │ the combined  │               │              │           │ │
+│ │               │ weight:**     │               │              │           │ │
+│ │               │    \[         │               │              │           │ │
+│ │               │    \text{Com… │               │              │           │ │
+│ │               │ weight} =     │               │              │           │ │
+│ │               │ \text{Weight  │               │              │           │ │
+│ │               │ of the        │               │              │           │ │
+│ │               │ elephant} +   │               │              │           │ │
+│ │               │ \text{Weight  │               │              │           │ │
+│ │               │ of the        │               │              │           │ │
+│ │               │ donkey} =     │               │              │           │ │
+│ │               │ 6000 \text{   │               │              │           │ │
+│ │               │ pounds} + 600 │               │              │           │ │
+│ │               │ \text{        │               │              │           │ │
+│ │               │ pounds} =     │               │              │           │ │
+│ │               │ 6600 \text{   │               │              │           │ │
+│ │               │ pounds}       │               │              │           │ │
+│ │               │    \]         │               │              │           │ │
+│ │               │               │               │              │           │ │
+│ │               │ 4. **Provide  │               │              │           │ │
+│ │               │ the final     │               │              │           │ │
+│ │               │ answer:**     │               │              │           │ │
+│ │               │    \[         │               │              │           │ │
+│ │               │    \boxed{66… │               │              │           │ │
+│ │               │    \]         │               │              │           │ │
+│ ├───────────────┼───────────────┼───────────────┼──────────────┼───────────┤ │
+│ │ SYSTEM        │ ASSISTANT     │          1.00 │         0.00 │      0.00 │ │
+│ │ You are a     │ To determine  │               │              │           │ │
+│ │ careful math  │ the total     │               │              │           │ │
+│ │ tutor. Solve  │ number of     │               │              │           │ │
+│ │ the problem   │ questions Bob │               │              │           │ │
+│ │ step by step. │ created in    │               │              │           │ │
+│ │ At the end,   │ the three     │               │              │           │ │
+│ │ write the     │ hours, we     │               │              │           │ │
+│ │ final numeric │ will          │               │              │           │ │
+│ │ answer on its │ calculate the │               │              │           │ │
+│ │ own line in   │ number of     │               │              │           │ │
+│ │ the form      │ questions     │               │              │           │ │
+│ │ '####         │ created each  │               │              │           │ │
+│ │ <number>'     │ hour and then │               │              │           │ │
+│ │ with no       │ sum them up.  │               │              │           │ │
+│ │ units.        │               │               │              │           │ │
+│ │               │ 1. **First    │               │              │           │ │
+│ │ USER          │ Hour:**       │               │              │           │ │
+│ │ Bob was       │    Bob        │               │              │           │ │
+│ │ creating a    │ created 13    │               │              │           │ │
+│ │ math test for │ questions.    │               │              │           │ │
+│ │ an online     │               │               │              │           │ │
+│ │ platform.  He │ 2. **Second   │               │              │           │ │
+│ │ created 13    │ Hour:**       │               │              │           │ │
+│ │ questions in  │    Bob        │               │              │           │ │
+│ │ the first     │ doubled his   │               │              │           │ │
+│ │ hour.  Bob    │ rate from the │               │              │           │ │
+│ │ then doubled  │ first hour.   │               │              │           │ │
+│ │ his rate for  │ Therefore,    │               │              │           │ │
+│ │ the second    │ the number of │               │              │           │ │
+│ │ hour, and     │ questions     │               │              │           │ │
+│ │ doubled his   │ created in    │               │              │           │ │
+│ │ second hour   │ the second    │               │              │           │ │
+│ │ rate for the  │ hour is:      │               │              │           │ │
+│ │ third hour.   │    \[         │               │              │           │ │
+│ │ How many      │    13 \times  │               │              │           │ │
+│ │ questions did │ 2 = 26        │               │              │           │ │
+│ │ Bob create in │    \]         │               │              │           │ │
+│ │ the three     │               │               │              │           │ │
+│ │ hours?        │ 3. **Third    │               │              │           │ │
+│ │               │ Hour:**       │               │              │           │ │
+│ │               │    Bob        │               │              │           │ │
+│ │               │ doubled his   │               │              │           │ │
+│ │               │ rate from the │               │              │           │ │
+│ │               │ second hour.  │               │              │           │ │
+│ │               │ Therefore,    │               │              │           │ │
+│ │               │ the number of │               │              │           │ │
+│ │               │ questions     │               │              │           │ │
+│ │               │ created in    │               │              │           │ │
+│ │               │ the third     │               │              │           │ │
+│ │               │ hour is:      │               │              │           │ │
+│ │               │    \[         │               │              │           │ │
+│ │               │    26 \times  │               │              │           │ │
+│ │               │ 2 = 52        │               │              │           │ │
+│ │               │    \]         │               │              │           │ │
+│ │               │               │               │              │           │ │
+│ │               │ Now, we sum   │               │              │           │ │
+│ │               │ the questions │               │              │           │ │
+│ │               │ created in    │               │              │           │ │
+│ │               │ each hour to  │               │              │           │ │
+│ │               │ find the      │               │              │           │ │
+│ │               │ total number  │               │              │           │ │
+│ │               │ of questions: │               │              │           │ │
+│ │               │ \[            │               │              │           │ │
+│ │               │ 13 + 26 + 52  │               │              │           │ │
+│ │               │ = 91          │               │              │           │ │
+│ │               │ \]            │               │              │           │ │
+│ │               │               │               │              │           │ │
+│ │               │ Thus, the     │               │              │           │ │
+│ │               │ total number  │               │              │           │ │
+│ │               │ of questions  │               │              │           │ │
+│ │               │ Bob created   │               │              │           │ │
+│ │               │ in the three  │               │              │           │ │
+│ │               │ hours is:     │               │              │           │ │
+│ │               │ \[            │               │              │           │ │
+│ │               │ \boxed{91}    │               │              │           │ │
+│ │               │ \]            │               │              │           │ │
+│ └───────────────┴───────────────┴───────────────┴──────────────┴───────────┘ │
+╰──────────────────────────────────────────────────────────────────────────────╯
+100%|██████████| 2/2 [00:40<00:00, 20.39s/it]                                             100%|██████████| 2/2 [00:40<00:00, 20.39s/it]{'loss': '-0.01632', 'grad_norm': '0.1101', 'learning_rate': '2.5e-05', 'num_tokens': '2.276e+04', 'completions/mean_length': '256.2', 'completions/min_length': '67', 'completions/max_length': '512', 'completions/clipped_ratio': '0.03125', 'completions/mean_terminated_length': '247.9', 'completions/min_terminated_length': '67', 'completions/max_terminated_length': '490', 'rewards/correctness_reward/mean': '0.5625', 'rewards/correctness_reward/std': '0.504', 'rewards/format_reward/mean': '0.01875', 'rewards/format_reward/std': '0.05923', 'reward': '0.5813', 'reward_std': '0.5114', 'frac_reward_zero_std': '0.125', 'kl': '0.0002459', 'entropy': '0.5762', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '19.3', 'epoch': '0.002141', 'gpu_mem_alloc_gb': '5.976', 'gpu_mem_peak_gb': '8.13', 'gpu_mem_reserved_gb': '8.75', 'step_wall_s': '20.07'}
+╭─────────────────────────────────── Step 2 ───────────────────────────────────╮
+│ ┏━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━┓ │
+│ ┃ Prompt        ┃ Completion    ┃ correctness_… ┃ format_rewa… ┃ Advantage ┃ │
+│ ┡━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━┩ │
+│ │ SYSTEM        │ ASSISTANT     │          1.00 │         0.00 │      0.37 │ │
+│ │ You are a     │ To determine  │               │              │           │ │
+│ │ careful math  │ the total     │               │              │           │ │
+│ │ tutor. Solve  │ amount of     │               │              │           │ │
+│ │ the problem   │ money raised  │               │              │           │ │
+│ │ step by step. │ by the        │               │              │           │ │
+│ │ At the end,   │ students, we  │               │              │           │ │
+│ │ write the     │ need to       │               │              │           │ │
+│ │ final numeric │ follow these  │               │              │           │ │
+│ │ answer on its │ steps:        │               │              │           │ │
+│ │ own line in   │               │               │              │           │ │
+│ │ the form      │ 1. Calculate  │               │              │           │ │
+│ │ '####         │ the number of │               │              │           │ │
+│ │ <number>'     │ students who  │               │              │           │ │
+│ │ with no       │ raised $30    │               │              │           │ │
+│ │ units.        │ each.         │               │              │           │ │
+│ │               │ 2. Calculate  │               │              │           │ │
+│ │ USER          │ the total     │               │              │           │ │
+│ │ Thirty        │ amount raised │               │              │           │ │
+│ │ students run  │ by the ten    │               │              │           │ │
+│ │ in a charity  │ students who  │               │              │           │ │
+│ │ race to raise │ raised $20    │               │              │           │ │
+│ │ money for the │ each.         │               │              │           │ │
+│ │ hurricane     │ 3. Calculate  │               │              │           │ │
+│ │ victims. Ten  │ the total     │               │              │           │ │
+│ │ of the        │ amount raised │               │              │           │ │
+│ │ students      │ by the        │               │              │           │ │
+│ │ raised $20    │ remaining     │               │              │           │ │
+│ │ each. The     │ students who  │               │              │           │ │
+│ │ rest of the   │ raised $30    │               │              │           │ │
+│ │ students      │ each.         │               │              │           │ │
+│ │ raised $30    │ 4. Add the    │               │              │           │ │
+│ │ each. How     │ two amounts   │               │              │           │ │
+│ │ much did the  │ together to   │               │              │           │ │
+│ │ students      │ get the total │               │              │           │ │
+│ │ raise in all? │ amount of     │               │              │           │ │
+│ │               │ money raised. │               │              │           │ │
+│ │               │               │               │              │           │ │
+│ │               │ Let's start   │               │              │           │ │
+│ │               │ with the      │               │              │           │ │
+│ │               │ first step:   │               │              │           │ │
+│ │               │               │               │              │           │ │
+│ │               │ 1. The total  │               │              │           │ │
+│ │               │ number of     │               │              │           │ │
+│ │               │ students is   │               │              │           │ │
+│ │               │ 30. Ten of    │               │              │           │ │
+│ │               │ them raised   │               │              │           │ │
+│ │               │ $20 each. So, │               │              │           │ │
+│ │               │ the number of │               │              │           │ │
+│ │               │ students who  │               │              │           │ │
+│ │               │ raised $30    │               │              │           │ │
+│ │               │ each is:      │               │              │           │ │
+│ │               │ \[ 30 - 10 =  │               │              │           │ │
+│ │               │ 20 \]         │               │              │           │ │
+│ │               │               │               │              │           │ │
+│ │               │ 2. The total  │               │              │           │ │
+│ │               │ amount raised │               │              │           │ │
+│ │               │ by the ten    │               │              │           │ │
+│ │               │ students who  │               │              │           │ │
+│ │               │ raised $20    │               │              │           │ │
+│ │               │ each is:      │               │              │           │ │
+│ │               │ \[ 10 \times  │               │              │           │ │
+│ │               │ 20 = 200 \]   │               │              │           │ │
+│ │               │               │               │              │           │ │
+│ │               │ 3. The total  │               │              │           │ │
+│ │               │ amount raised │               │              │           │ │
+│ │               │ by the twenty │               │              │           │ │
+│ │               │ students who  │               │              │           │ │
+│ │               │ raised $30    │               │              │           │ │
+│ │               │ each is:      │               │              │           │ │
+│ │               │ \[ 20 \times  │               │              │           │ │
+│ │               │ 30 = 600 \]   │               │              │           │ │
+│ │               │               │               │              │           │ │
+│ │               │ 4. Adding     │               │              │           │ │
+│ │               │ these two     │               │              │           │ │
+│ │               │ amounts       │               │              │           │ │
+│ │               │ together, the │               │              │           │ │
+│ │               │ total amount  │               │              │           │ │
+│ │               │ of money      │               │              │           │ │
+│ │               │ raised is:    │               │              │           │ │
+│ │               │ \[ 200 + 600  │               │              │           │ │
+│ │               │ = 800 \]      │               │              │           │ │
+│ │               │               │               │              │           │ │
+│ │               │ Therefore,    │               │              │           │ │
+│ │               │ the students  │               │              │           │ │
+│ │               │ raised a      │               │              │           │ │
+│ │               │ total of:     │               │              │           │ │
+│ │               │ \[            │               │              │           │ │
+│ │               │ \boxed{800}   │               │              │           │ │
+│ │               │ \]            │               │              │           │ │
+│ ├───────────────┼───────────────┼───────────────┼──────────────┼───────────┤ │
+│ │ SYSTEM        │ ASSISTANT     │          1.00 │         0.00 │      0.87 │ │
+│ │ You are a     │ To find the   │               │              │           │ │
+│ │ careful math  │ average GPA   │               │              │           │ │
+│ │ tutor. Solve  │ for the       │               │              │           │ │
+│ │ the problem   │ school, we    │               │              │           │ │
+│ │ step by step. │ need to       │               │              │           │ │
+│ │ At the end,   │ follow these  │               │              │           │ │
+│ │ write the     │ steps:        │               │              │           │ │
+│ │ final numeric │               │               │              │           │ │
+│ │ answer on its │ 1. Determine  │               │              │           │ │
+│ │ own line in   │ the GPA for   │               │              │           │ │
+│ │ the form      │ 7th graders.  │               │              │           │ │
+│ │ '####         │ 2. Determine  │               │              │           │ │
+│ │ <number>'     │ the GPA for   │               │              │           │ │
+│ │ with no       │ 8th graders.  │               │              │           │ │
+│ │ units.        │ 3. Find the   │               │              │           │ │
+│ │               │ total GPA for │               │              │           │ │
+│ │ USER          │ all students. │               │              │           │ │
+│ │ The average   │ 4. Divide the │               │              │           │ │
+│ │ GPA for 6th   │ total GPA by  │               │              │           │ │
+│ │ graders is    │ the number of │               │              │           │ │
+│ │ 93, the 7th   │ students to   │               │              │           │ │
+│ │ graders is 2  │ find the      │               │              │           │ │
+│ │ more than the │ average GPA.  │               │              │           │ │
+│ │ 6th graders   │               │               │              │           │ │
+│ │ and the 8th   │ Step 1: The   │               │              │           │ │
+│ │ graders       │ GPA for 6th   │               │              │           │ │
+│ │ average GPA   │ graders is    │               │              │           │ │
+│ │ is 91.  What  │ given as 93.  │               │              │           │ │
+│ │ is the        │ Since the GPA │               │              │           │ │
+│ │ average GPA   │ for 7th       │               │              │           │ │
+│ │ for the       │ graders is 2  │               │              │           │ │
+│ │ school?       │ more than     │               │              │           │ │
+│ │               │ that, the GPA │               │              │           │ │
+│ │               │ for 7th       │               │              │           │ │
+│ │               │ graders is:   │               │              │           │ │
+│ │               │ \[ 93 + 2 =   │               │              │           │ │
+│ │               │ 95 \]         │               │              │           │ │
+│ │               │               │               │              │           │ │
+│ │               │ Step 2: The   │               │              │           │ │
+│ │               │ GPA for 8th   │               │              │           │ │
+│ │               │ graders is    │               │              │           │ │
+│ │               │ given as 91.  │               │              │           │ │
+│ │               │               │               │              │           │ │
+│ │               │ Step 3: To    │               │              │           │ │
+│ │               │ find the      │               │              │           │ │
+│ │               │ total GPA for │               │              │           │ │
+│ │               │ all students, │               │              │           │ │
+│ │               │ we add the    │               │              │           │ │
+│ │               │ GPA for 6th   │               │              │           │ │
+│ │               │ graders, 7th  │               │              │           │ │
+│ │               │ graders, and  │               │              │           │ │
+│ │               │ 8th graders:  │               │              │           │ │
+│ │               │ \[ 93 + 95 +  │               │              │           │ │
+│ │               │ 91 = 279 \]   │               │              │           │ │
+│ │               │               │               │              │           │ │
+│ │               │ Step 4: To    │               │              │           │ │
+│ │               │ find the      │               │              │           │ │
+│ │               │ average GPA,  │               │              │           │ │
+│ │               │ we divide the │               │              │           │ │
+│ │               │ total GPA by  │               │              │           │ │
+│ │               │ the number of │               │              │           │ │
+│ │               │ students      │               │              │           │ │
+│ │               │ (which is 3): │               │              │           │ │
+│ │               │ \[            │               │              │           │ │
+│ │               │ \frac{279}{3} │               │              │           │ │
+│ │               │ = 93 \]       │               │              │           │ │
+│ │               │               │               │              │           │ │
+│ │               │ So, the       │               │              │           │ │
+│ │               │ average GPA   │               │              │           │ │
+│ │               │ for the       │               │              │           │ │
+│ │               │ school is:    │               │              │           │ │
+│ │               │ \[ 93 \]      │               │              │           │ │
+│ │               │               │               │              │           │ │
+│ │               │ Therefore,    │               │              │           │ │
+│ │               │ the answer    │               │              │           │ │
+│ │               │ is:           │               │              │           │ │
+│ │               │ \[ \boxed{93} │               │              │           │ │
+│ │               │ \]            │               │              │           │ │
+│ └───────────────┴───────────────┴───────────────┴──────────────┴───────────┘ │
+╰──────────────────────────────────────────────────────────────────────────────╯
+                                             100%|██████████| 2/2 [00:41<00:00, 20.39s/it]{'train_runtime': '41.29', 'train_samples_per_second': '1.55', 'train_steps_per_second': '0.048', 'train_loss': '-0.03418', 'epoch': '0.002141', 'gpu_mem_alloc_gb': '5.976', 'gpu_mem_peak_gb': '8.13', 'gpu_mem_reserved_gb': '8.75', 'step_wall_s': '20.07'}
+╭─────────────────────────────────── Step 2 ───────────────────────────────────╮
+│ ┏━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━┓ │
+│ ┃ Prompt        ┃ Completion    ┃ correctness_… ┃ format_rewa… ┃ Advantage ┃ │
+│ ┡━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━┩ │
+│ │ SYSTEM        │ ASSISTANT     │          0.00 │         0.00 │     -0.87 │ │
+│ │ You are a     │ The 7th       │               │              │           │ │
+│ │ careful math  │ graders       │               │              │           │ │
+│ │ tutor. Solve  │ average GPA   │               │              │           │ │
+│ │ the problem   │ is 2 more     │               │              │           │ │
+│ │ step by step. │ than the 6th  │               │              │           │ │
+│ │ At the end,   │ graders GPA   │               │              │           │ │
+│ │ write the     │ of 93 which   │               │              │           │ │
+│ │ final numeric │ means 6th     │               │              │           │ │
+│ │ answer on its │ graders       │               │              │           │ │
+│ │ own line in   │ average GPA = │               │              │           │ │
+│ │ the form      │ 93            │               │              │           │ │
+│ │ '####         │ 7th graders   │               │              │           │ │
+│ │ <number>'     │ average GPA = │               │              │           │ │
+│ │ with no       │ 93 + 2 = 95   │               │              │           │ │
+│ │ units.        │ 8th graders   │               │              │           │ │
+│ │               │ average GPA = │               │              │           │ │
+│ │ USER          │ 91            │               │              │           │ │
+│ │ The average   │ The average   │               │              │           │ │
+│ │ GPA for 6th   │ GPA for the   │               │              │           │ │
+│ │ graders is    │ school = (93  │               │              │           │ │
+│ │ 93, the 7th   │ + 95 + 91) /  │               │              │           │ │
+│ │ graders is 2  │ 3 = 56        │               │              │           │ │
+│ │ more than the │ You got 56    │               │              │           │ │
+│ │ 6th graders   │ for your      │               │              │           │ │
+│ │ and the 8th   │ final answer  │               │              │           │ │
+│ │ graders       │               │               │              │           │ │
+│ │ average GPA   │               │               │              │           │ │
+│ │ is 91.  What  │               │               │              │           │ │
+│ │ is the        │               │               │              │           │ │
+│ │ average GPA   │               │               │              │           │ │
+│ │ for the       │               │               │              │           │ │
+│ │ school?       │               │               │              │           │ │
+│ ├───────────────┼───────────────┼───────────────┼──────────────┼───────────┤ │
+│ │ SYSTEM        │ ASSISTANT     │          1.00 │         0.00 │      0.87 │ │
+│ │ You are a     │ To determine  │               │              │           │ │
+│ │ careful math  │ the current   │               │              │           │ │
+│ │ tutor. Solve  │ number of     │               │              │           │ │
+│ │ the problem   │ students in   │               │              │           │ │
+│ │ step by step. │ the class, we │               │              │           │ │
+│ │ At the end,   │ will follow   │               │              │           │ │
+│ │ write the     │ these steps:  │               │              │           │ │
+│ │ final numeric │               │               │              │           │ │
+│ │ answer on its │ 1. Calculate  │               │              │           │ │
+│ │ own line in   │ the number of │               │              │           │ │
+│ │ the form      │ girls at the  │               │              │           │ │
+│ │ '####         │ beginning of  │               │              │           │ │
+│ │ <number>'     │ the academic  │               │              │           │ │
+│ │ with no       │ year.         │               │              │           │ │
+│ │ units.        │ 2. Determine  │               │              │           │ │
+│ │               │ the number of │               │              │           │ │
+│ │ USER          │ girls after   │               │              │           │ │
+│ │ At the        │ the transfer  │               │              │           │ │
+│ │ beginning of  │ students were │               │              │           │ │
+│ │ an academic   │ admitted.     │               │              │           │ │
+│ │ year, there   │ 3. Find the   │               │              │           │ │
+│ │ were 15 boys  │ total number  │               │              │           │ │
+│ │ in a class    │ of students   │               │              │           │ │
+│ │ and the       │ after the     │               │              │           │ │
+│ │ number of     │ transfer      │               │              │           │ │
+│ │ girls was 20% │ students were │               │              │           │ │
+│ │ greater.      │ admitted.     │               │              │           │ │
+│ │ Later in the  │               │               │              │           │ │
+│ │ year,         │ Step 1:       │               │              │           │ │
+│ │ transfer      │ Calculate the │               │              │           │ │
+│ │ students were │ number of     │               │              │           │ │
+│ │ admitted such │ girls at the  │               │              │           │ │
+│ │ that the      │ beginning of  │               │              │           │ │
+│ │ number of     │ the academic  │               │              │           │ │
+│ │ girls doubled │ year.         │               │              │           │ │
+│ │ but the       │ The number of │               │              │           │ │
+│ │ number of     │ girls is 20%  │               │              │           │ │
+│ │ boys remained │ greater than  │               │              │           │ │
+│ │ the same. How │ the number of │               │              │           │ │
+│ │ many students │ boys. Since   │               │              │           │ │
+│ │ are in the    │ there are 15  │               │              │           │ │
+│ │ class now?    │ boys          │               │              │           │ │
+│ │               │ initially:    │               │              │           │ │
+│ │               │ \[            │               │              │           │ │
+│ │               │ \text{Number  │               │              │           │ │
+│ │               │ of girls} =   │               │              │           │ │
+│ │               │ 15 + 0.2      │               │              │           │ │
+│ │               │ \times 15 =   │               │              │           │ │
+│ │               │ 15 + 3 = 18   │               │              │           │ │
+│ │               │ \]            │               │              │           │ │
+│ │               │ So, there are │               │              │           │ │
+│ │               │ 18 girls at   │               │              │           │ │
+│ │               │ the beginning │               │              │           │ │
+│ │               │ of the        │               │              │           │ │
+│ │               │ academic      │               │              │           │ │
+│ │               │ year.         │               │              │           │ │
+│ │               │               │               │              │           │ │
+│ │               │ Step 2:       │               │              │           │ │
+│ │               │ Determine the │               │              │           │ │
+│ │               │ number of     │               │              │           │ │
+│ │               │ girls after   │               │              │           │ │
+│ │               │ the transfer  │               │              │           │ │
+│ │               │ students were │               │              │           │ │
+│ │               │ admitted.     │               │              │           │ │
+│ │               │ The number of │               │              │           │ │
+│ │               │ girls doubles │               │              │           │ │
+│ │               │ after the     │               │              │           │ │
+│ │               │ transfer      │               │              │           │ │
+│ │               │ students are  │               │              │           │ │
+│ │               │ admitted:     │               │              │           │ │
+│ │               │ \[            │               │              │           │ │
+│ │               │ \text{New     │               │              │           │ │
+│ │               │ number of     │               │              │           │ │
+│ │               │ girls} = 2    │               │              │           │ │
+│ │               │ \times 18 =   │               │              │           │ │
+│ │               │ 36            │               │              │           │ │
+│ │               │ \]            │               │              │           │ │
+│ │               │ So, there are │               │              │           │ │
+│ │               │ now 36 girls  │               │              │           │ │
+│ │               │ in the class. │               │              │           │ │
+│ │               │               │               │              │           │ │
+│ │               │ Step 3: Find  │               │              │           │ │
+│ │               │ the total     │               │              │           │ │
+│ │               │ number of     │               │              │           │ │
+│ │               │ students      │               │              │           │ │
+│ │               │ after the     │               │              │           │ │
+│ │               │ transfer      │               │              │           │ │
+│ │               │ students were │               │              │           │ │
+│ │               │ admitted.     │               │              │           │ │
+│ │               │ The number of │               │              │           │ │
+│ │               │ boys remains  │               │              │           │ │
+│ │               │ the same      │               │              │           │ │
+│ │               │ after the     │               │              │           │ │
+│ │               │ transfer      │               │              │           │ │
+│ │               │ students were │               │              │           │ │
+│ │               │ admitted, so  │               │              │           │ │
+│ │               │ there are     │               │              │           │ │
+│ │               │ still 15      │               │              │           │ │
+│ │               │ boys.         │               │              │           │ │
+│ │               │ Therefore,    │               │              │           │ │
+│ │               │ the total     │               │              │           │ │
+│ │               │ number of     │               │              │           │ │
+│ │               │ students is:  │               │              │           │ │
+│ │               │ \[            │               │              │           │ │
+│ │               │ \text{Total   │               │              │           │ │
+│ │               │ number of     │               │              │           │ │
+│ │               │ students} =   │               │              │           │ │
+│ │               │ 15 \text{     │               │              │           │ │
+│ │               │ (boys)} + 36  │               │              │           │ │
+│ │               │ \text{        │               │              │           │ │
+│ │               │ (girls)} = 51 │               │              │           │ │
+│ │               │ \]            │               │              │           │ │
+│ │               │ So, the total │               │              │           │ │
+│ │               │ number of     │               │              │           │ │
+│ │               │ students in   │               │              │           │ │
+│ │               │ the class now │               │              │           │ │
+│ │               │ is:           │               │              │           │ │
+│ │               │ \[            │               │              │           │ │
+│ │               │ \boxed{51}    │               │              │           │ │
+│ │               │ \]            │               │              │           │ │
+│ └───────────────┴───────────────┴───────────────┴──────────────┴───────────┘ │
+╰──────────────────────────────────────────────────────────────────────────────╯
+100%|██████████| 2/2 [00:41<00:00, 20.65s/it]
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "max_steps": 2,
+  "num_generations": 4,
+  "max_completion_length": 512,
+  "prompts_per_step": 8,
+  "micro_batch": 8,
+  "grad_accum": 4,
+  "lr": 5e-05,
+  "beta": 0.04,
+  "seed": 42,
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05
+  },
+  "train_wall_s": 41.4,
+  "peak_gpu_mem_gb": 8.13,
+  "torch": "2.11.0+cu128"
+}

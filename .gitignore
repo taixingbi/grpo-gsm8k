@@ -1,0 +1,41 @@
+# --- Model weights / checkpoints (kept on gpu-node-2; see results/ARTIFACTS.md) ---
+checkpoint-*/
+**/final_adapter/*
+!**/final_adapter/adapter_config.json
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+
+# --- Caches ---
+.cache/
+**/.cache/
+huggingface/
+hf_cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+wandb/
+runs/
+mlruns/
+
+# --- Credentials / secrets ---
+.env
+.env.*
+*.pem
+*.key
+.netrc
+.huggingface/
+**/token
+credentials*
+secrets*
+
+# --- Local / OS junk ---
+.DS_Store
+*.pid
+.vscode/
+.idea/

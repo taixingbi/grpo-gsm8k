@@ -1,0 +1,13 @@
+Paired: both=188 fixed=33 broke=18 neither=61
+
+Fixed by GRPO (n=33), baseline failure mode:
+   24  baseline final answer wrong, gold absent (possible reasoning change)
+    8  gold number present in baseline output (extraction/format miss)
+    1  baseline truncated at 512 tok
+
+Broken by GRPO (n=18), GRPO failure mode:
+   18  GRPO wrong answer
+
+Baseline answer style: #### =22, \boxed =139, neither =139
+Strict accuracy (must use #### AND be correct): base=0.047 grpo=0.633
+Upper-bound 'non-format' accuracy if all truncation/extraction fixes are discounted: 0.707 (vs baseline 0.687)

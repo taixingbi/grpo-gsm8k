@@ -1,0 +1,10 @@
+stopped after 2s
+    PID COMMAND
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+/home/tb/miniconda3/envs/vllm/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+memory.used [MiB], memory.total [MiB]
+15 MiB, 24576 MiB
+pid, used_gpu_memory [MiB]
+endpoint down (expected)
